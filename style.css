@@ -1,0 +1,233 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+    height: 35px;
+}
+.numail {
+    align-items: left;
+    text-align: center;
+    margin-top: 7px;
+    justify-content: space-around;
+}
+.vline {
+    border-left: 1px solid #b8a4a4;
+    height: 45px;
+    margin-top: -17px;
+}
+.bookbutton, .lang, .rightnav, .navbar2{
+    display: inline-flex;
+    margin-left: 20px;
+}
+.contactinfo, .social-icons {
+    list-style-type: none;
+    margin: 10px;
+    padding: 0;
+    display: inline-flex;
+}
+.fa-facebook-f, .fa-twitter, .fa-linkedin-in, .fa-instagram{
+    color: black;
+    margin: 3px;
+}
+.fa-facebook-f:hover,
+.fa-twitter:hover,
+.fa-linkedin-in:hover,
+.fa-instagram:hover {
+  color: #dfa974;
+  transition: color 0.3s ease;
+}
+.rightside {
+    display: flex;
+    align-items: center;
+    margin-top: -8px;
+    }
+.bookbutton button{
+    background-color: #dfa974; 
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    height: 45px;
+}
+.lang {
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+    gap: 5px;
+}
+.us {
+   border-radius: 50%;
+}
+.linebreak {
+    display:;
+    width: 100%;
+    margin-top: 0px;
+    border: 0;
+    height: 1px;
+    background: #ccc;
+}
+.rightnav {
+    margin: 1px;
+}
+.navbar2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 95%;
+    height: 50px;
+}
+.menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 20px;
+}
+
+.menu li, .menu a {
+  border: none;
+  outline: none;
+  margin: 0;
+  padding: 0 6px;
+  text-decoration: none;
+}
+
+.menu a {
+  color: black;
+  transition: color 0.3s ease;
+}
+
+.menu a:hover {
+  color: #dfa974;
+  border-bottom: 2px solid #dfa974;
+}
+.slideshow {
+  width: 100%;
+  height: 700px;
+  position: relative;
+  overflow: hidden;
+  display: block;
+}
+.photo {
+  filter: brightness(0.5);
+}
+.slideshow img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  animation: slide 18s infinite;
+}
+
+.slideshow img:nth-child(1) { animation-delay: 0s; }
+.slideshow img:nth-child(2) { animation-delay: 6s; }
+.slideshow img:nth-child(3) { animation-delay: 12s; }
+
+@keyframes slide {
+  0% { opacity: 0; }
+  10% { opacity: 1; }
+  30% { opacity: 1; }
+  40% { opacity: 0; }
+  100% { opacity: 0; }
+}
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;  
+  align-items: center;     
+  text-align: center;
+  z-index: 5;
+}
+.maintext {
+  position: absolute;
+  top: 50%;
+  left: 20%;
+  font-family: "Lora", serif;
+  font-optical-sizing: auto;
+  font-weight:500;
+  font-style: normal;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  font-size: 50px;
+}
+.subtext {
+  position: absolute;
+  top: 65%;
+  left: 20%;
+  font-family: "Lora", serif;
+  font-optical-sizing: auto;
+  font-weight:400;
+  font-style: normal;
+  color: rgb(255, 255, 255);
+  text-align: left;
+  font-size: 20px;
+  width: 500px;
+}
+.btn1 {
+  position: absolute;
+  top: 80%;
+  left: 20%;
+  border: none;
+  padding: 12px 2px;
+  text-align: center;
+  font-size: 16px;
+  background: none;
+  color: white;
+  font-family: "Cabin", sans-serif;
+   z-index: 10;
+}
+.btn1:hover {
+  color: #dfa974;
+  border-bottom: 2px solid #dfa974;
+}
+.bookingform {
+  position:absolute;
+  top: 55%;
+  left: 60%;
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  justify-content: center;
+  align-items: left;
+}
+.form {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 15px 25px;
+  align-items: left;
+  width: 300px;
+}
+.form li {
+  display: flex;
+  flex-direction: column;
+}
+.options, .dateinput {
+  padding: 5px;
+  font-size: 14px;
+}
+.header {
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.button {
+  border: 1px solid #dfa974;
+  border-radius: 3px;
+  padding: 8px 15px;
+  color: #dfa974;
+  background: none;
+  font-size: small;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.button:hover {
+  background-color: #dfa974;
+  color: white;
+}
